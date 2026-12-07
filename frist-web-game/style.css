@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #222;
+    color: white;
+}
+
+.game {
+    width: 600px;
+    height: 350px;
+    background-color: #e0f7fa;
+    border-radius: 20px;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    background-image:
+        linear-gradient(#b0dce0 1px, transparent 1px),
+        linear-gradient(90deg, #b0dce0 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+.score {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#player {
+    width: 35px;
+    height: 35px;
+    background-color: blue;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+#coin {
+    width: 25px;
+    height: 25px;
+    background-color: gold;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 300px;
+}
