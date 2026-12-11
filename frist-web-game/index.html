@@ -3,44 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>لعبة تحدي الذاكرة</title>
+    <title>تحدي الذاكرة - Phaser 4</title>
     <link rel="stylesheet" href="style1.css">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@4.2.1/dist/phaser.min.js"></script>
 </head>
-
 <body>
-
-    <div class="game-container">
-
+    <main class="game-container">
         <h1>🧠 تحدي الذاكرة</h1>
         <p class="subtitle">اختبري ذاكرتك واكتشفي الصور المتشابهة!</p>
 
-        <div class="game-info">
-            <div class="info-box">
-                <span>⏱️ الوقت</span>
-                <h3 id="timer">00:00</h3>
-            </div>
+        <section class="game-info" aria-label="معلومات اللعبة">
+            <div class="info-box"><span>⏱️ الوقت</span><h3 id="timer">00:00</h3></div>
+            <div class="info-box"><span>🎯 المحاولات</span><h3 id="moves">0</h3></div>
+            <div class="info-box"><span>⭐ الأزواج</span><h3 id="matches">0 / 8</h3></div>
+        </section>
 
-            <div class="info-box">
-                <span>🎯 المحاولات</span>
-                <h3 id="moves">0</h3>
-            </div>
+        <div id="gameBoard" class="phaser-board" aria-label="لوحة كروت الذاكرة"></div>
+        <button id="restartBtn" type="button">🔄 إعادة اللعب</button>
+        <p id="message" role="status" aria-live="polite"></p>
+        <p class="powered-by">تم تطوير اللعبة باستخدام Phaser 4</p>
+    </main>
 
-            <div class="info-box">
-                <span>⭐ الأزواج</span>
-                <h3 id="matches">0 / 8</h3>
-            </div>
-        </div>
-
-        <div class="cards-container" id="gameBoard">
-        </div>
-
-        <button id="restartBtn">🔄 إعادة اللعب</button>
-
-        <p id="message"></p>
-
-    </div>
-
-    <script src="script1.js"></script>
-
+    <script src="memory-phaser.js"></script>
 </body>
 </html>

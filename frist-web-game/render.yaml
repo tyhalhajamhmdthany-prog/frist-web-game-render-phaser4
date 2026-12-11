@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: first-web-game
+    name: frist-web-game-render-phaser4
     runtime: static
     buildCommand: ""
     staticPublishPath: .

@@ -1,20 +1,14 @@
 body {
     margin: 0;
-    padding: 16px;
+    padding: 0;
     background-color: #eeeeee;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    box-sizing: border-box;
 }
 
 #game-container {
-    width: min(800px, 100%);
-}
-
-#game-container canvas {
-    display: block;
-    max-width: 100%;
-    height: auto;
+    width: 800px;
+    height: 480px;
 }
